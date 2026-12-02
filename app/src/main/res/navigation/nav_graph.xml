@@ -22,4 +22,9 @@
         android:id="@+id/accountFragment"
         android:name="com.example.safereturn.AccountFragment"
         android:label="Konto" />
+
+    <fragment
+        android:id="@+id/compassFragment"
+        android:name="com.example.safereturn.CompassFragment"
+        android:label="Kompas" />
 </navigation>
