@@ -4,6 +4,10 @@
         android:icon="@android:drawable/ic_menu_compass"
         android:title="Nawigator" />
     <item
+        android:id="@+id/compassFragment"
+        android:icon="@android:drawable/ic_menu_directions"
+        android:title="Kompas" />
+    <item
         android:id="@+id/pointsListFragment"
         android:icon="@android:drawable/ic_menu_myplaces"
         android:title="Baza Miejsc" />
