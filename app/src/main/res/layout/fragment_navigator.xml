@@ -4,88 +4,50 @@
     android:layout_height="match_parent"
     android:background="@color/bg_light"
     android:orientation="vertical"
-    android:padding="20dp">
+    android:padding="16dp">
 
-    <!-- przycisk do wylogowania -->
+    <!-- wspolrzedne -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginBottom="12dp"
         android:background="@color/card_bg"
-        android:elevation="1dp"
-        android:gravity="center_vertical"
-        android:orientation="horizontal"
-        android:padding="12dp">
-
-        <TextView
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:text="🟢 GPS: Stabilny • Cloud: Online"
-            android:textColor="@color/forest_primary"
-            android:textSize="12sp"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/btnLogout"
-            android:layout_width="wrap_content"
-            android:layout_height="48dp"
-            android:backgroundTint="@color/forest_accent"
-            android:insetTop="0dp"
-            android:insetBottom="0dp"
-            android:text="Wyloguj"
-            android:textColor="@android:color/white"
-            android:textSize="11sp"
-            android:textStyle="bold" />
-    </LinearLayout>
-
-    <!-- cel nawigacji -->
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:background="@color/card_bg"
         android:elevation="2dp"
         android:orientation="vertical"
-        android:padding="16dp">
+        android:padding="14dp">
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="AKTYWNY CEL (LINIA PROSTA)"
-            android:textColor="@color/forest_accent"
+            android:text="AKTUALNA POZYCJA GPS"
+            android:textColor="@color/forest_primary"
             android:textSize="11sp"
             android:textStyle="bold" />
 
         <TextView
+            android:id="@+id/tvCurrentCoordinates"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="4dp"
-            android:text="BAZA: Samochód (Leśny Parking)"
+            android:text="Szerokość: 0.0000 • Długość: 0.0000"
             android:textColor="@color/text_main"
-            android:textSize="18sp"
+            android:textSize="14sp"
             android:textStyle="bold" />
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="4dp"
-            android:text="Odległość: 850 metrów • Azymut: 142°"
-            android:textColor="@color/text_muted"
-            android:textSize="13sp" />
     </LinearLayout>
 
-    <!-- sekcja mapy google -->
+    <!-- mapa -->
     <androidx.fragment.app.FragmentContainerView
         android:id="@+id/map"
         android:name="com.google.android.gms.maps.SupportMapFragment"
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
-        android:layout_marginVertical="16dp"
+        android:layout_marginBottom="12dp"
         android:elevation="1dp" />
 
-    <!-- przyciski dolne -->
+    <!-- przyciski -->
     <Button
+        android:id="@+id/btnSaveCurrentAsBase"
         android:layout_width="match_parent"
         android:layout_height="50dp"
         android:layout_marginBottom="8dp"
@@ -96,6 +58,7 @@
         android:textStyle="bold" />
 
     <Button
+        android:id="@+id/btnSelectOtherTarget"
         android:layout_width="match_parent"
         android:layout_height="48dp"
         android:backgroundTint="@color/forest_accent"
