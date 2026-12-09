@@ -2,7 +2,7 @@
     <item
         android:id="@+id/navigatorFragment"
         android:icon="@android:drawable/ic_menu_compass"
-        android:title="Nawigator" />
+        android:title="Mapa" />
     <item
         android:id="@+id/compassFragment"
         android:icon="@android:drawable/ic_menu_directions"
@@ -10,11 +10,11 @@
     <item
         android:id="@+id/pointsListFragment"
         android:icon="@android:drawable/ic_menu_myplaces"
-        android:title="Baza Miejsc" />
+        android:title="Moje punkty" />
     <item
-        android:id="@+id/addPointFragment"
-        android:icon="@android:drawable/ic_menu_add"
-        android:title="Dodaj Punkt" />
+        android:id="@+id/activityStatsFragment"
+        android:icon="@android:drawable/ic_menu_recent_history"
+        android:title="Trasa" />
     <item
         android:id="@+id/accountFragment"
         android:icon="@android:drawable/ic_menu_manage"

@@ -6,17 +6,21 @@
     <fragment
         android:id="@+id/navigatorFragment"
         android:name="com.example.safereturn.NavigatorFragment"
-        android:label="Nawigator" />
+        android:label="Mapa" />
 
     <fragment
         android:id="@+id/pointsListFragment"
         android:name="com.example.safereturn.PointsListFragment"
-        android:label="Baza Miejsc" />
+        android:label="Moje punkty">
+        <action
+            android:id="@+id/action_pointsListFragment_to_addPointFragment"
+            app:destination="@id/addPointFragment" />
+    </fragment>
 
     <fragment
         android:id="@+id/addPointFragment"
         android:name="com.example.safereturn.AddPointFragment"
-        android:label="Dodaj Punkt" />
+        android:label="Dodaj punkt" />
 
     <fragment
         android:id="@+id/accountFragment"
@@ -27,4 +31,9 @@
         android:id="@+id/compassFragment"
         android:name="com.example.safereturn.CompassFragment"
         android:label="Kompas" />
+
+    <fragment
+        android:id="@+id/activityStatsFragment"
+        android:name="com.example.safereturn.ActivityStatsFragment"
+        android:label="Trasa" />
 </navigation>
