@@ -69,7 +69,7 @@
         android:textColorHint="#666666"
         android:textSize="13sp" />
 
-    <!-- przełącznik do ustawienia punktu na prywatny lub publiczny  -->
+
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -89,7 +89,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Zabezpiecz Sejfem Biometrycznym"
+                android:text="Oznacz punkt jako prywatny"
                 android:textColor="@color/text_main"
                 android:textSize="14sp"
                 android:textStyle="bold" />
@@ -97,7 +97,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Wymagaj odcisku palca przy odczycie"
+                android:text="Punkt pojawi się w prywatnej sekcji Twojej bazy"
                 android:textColor="@color/text_muted"
                 android:textSize="11sp" />
         </LinearLayout>
@@ -110,7 +110,7 @@
             android:minHeight="48dp"/>
     </LinearLayout>
 
-    <!-- przycisk zapisu w bazie -->
+
     <Button
         android:id="@+id/btnSavePoint"
         android:layout_width="match_parent"
